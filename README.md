@@ -1,3 +1,5 @@
+#  LIVE DEMO : https://ai-data-analysis-jugkbcxgi5ege3jhxfwqnq.streamlit.app/
+
 # AI Data Analysis & ML Agent
 
 An end-to-end Streamlit application for CSV and Excel dataset analysis, data quality checking, AI-assisted insight generation, baseline machine learning training, model download, prediction demo, and Markdown/Word/PDF report generation.
