@@ -1,5 +1,13 @@
 # Changelog
 
+## V2.7 - Training and Documentation Fixes
+
+### Changed
+- Classification train/test split now uses stratify so class proportions match in both sets (falls back to a normal split if a class has fewer than 2 rows).
+- ML task suggestions now list only the models and metrics the app actually trains and computes.
+- Fixed the local clone instructions in the README.
+- Removed committed __pycache__ files from version control.
+
 ## V2.6B - Final Link and Repository Rename
 
 ### Changed

@@ -45,11 +45,20 @@ def train_baseline_model(df, selected_target, task_info, numeric_cols, categoric
     X = df_model[feature_cols]
     y = df_model[selected_target]
 
+    is_classification = task_info["task_type"] in [
+        "Binary Classification",
+        "Multi-class Classification"
+    ]
+    # Stratify keeps class proportions the same in train and test sets.
+    # It needs at least 2 rows per class, otherwise fall back to a normal split.
+    stratify_target = y if is_classification and y.value_counts().min() >= 2 else None
+
     X_train, X_test, y_train, y_test = train_test_split(
         X,
         y,
         test_size=0.2,
-        random_state=42
+        random_state=42,
+        stratify=stratify_target
     )
 
     numeric_transformer = Pipeline(steps=[

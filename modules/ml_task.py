@@ -23,11 +23,11 @@ def suggest_ml_task(df, target_col, numeric_cols, categorical_cols, id_cols):
         )
         suggested_models = [
             "Linear Regression",
-            "Random Forest Regressor",
-            "XGBoost Regressor"
+            "Random Forest Regressor"
         ]
         suggested_metrics = [
             "MAE",
+            "MSE",
             "RMSE",
             "R² Score"
         ]
@@ -40,16 +40,14 @@ def suggest_ml_task(df, target_col, numeric_cols, categorical_cols, id_cols):
         )
         suggested_models = [
             "Logistic Regression",
-            "Decision Tree",
-            "Random Forest",
-            "XGBoost Classifier"
+            "Random Forest Classifier"
         ]
         suggested_metrics = [
             "Accuracy",
-            "Precision",
-            "Recall",
-            "F1-score",
-            "ROC-AUC"
+            "Precision (weighted)",
+            "Recall (weighted)",
+            "F1-score (weighted)",
+            "Confusion Matrix"
         ]
 
     else:
@@ -59,15 +57,14 @@ def suggest_ml_task(df, target_col, numeric_cols, categorical_cols, id_cols):
             "Therefore, this dataset is suitable for a multi-class classification task."
         )
         suggested_models = [
-            "Decision Tree",
-            "Random Forest",
-            "XGBoost Classifier",
-            "Support Vector Machine"
+            "Logistic Regression",
+            "Random Forest Classifier"
         ]
         suggested_metrics = [
             "Accuracy",
-            "Macro F1-score",
-            "Weighted F1-score",
+            "Precision (weighted)",
+            "Recall (weighted)",
+            "F1-score (weighted)",
             "Confusion Matrix"
         ]
 

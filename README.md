@@ -239,7 +239,7 @@ AI_Data_Analysis_ML_Agent/
 
 ```bash
 git clone https://github.com/sumitbavaskar/AI-data-analysis.git
-cd AI_Data_Analysis_ML_Agent
+cd AI-data-analysis
 ```
 
 ### 2. Create and activate a virtual environment
